@@ -1,0 +1,9 @@
+title: "Fényképek és kirándulás"
+description: "Írások a szabadidőről és a mindennapokról."
+url: "https://dorinaborcsi.github.io"
+baseurl: "/Fenykepekeskirandulas"
+accent: "#a2491f"
+lang: hu
+timezone: Europe/Budapest
+future: true
+excerpt_separator: ""
